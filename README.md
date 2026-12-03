@@ -31,6 +31,12 @@ bb plugin install . --yes
 
 Check that it runs: `bb plugin list` should show **Key Handoff** as running.
 
+## What it looks like
+
+![The key form in a Codex thread](screenshots/form.png)
+
+![The agent gets back only the names](screenshots/saved.png)
+
 ## Try it
 
 In any thread, ask: *"Set up my Firecrawl key so you can scrape pages."* You should see:
@@ -53,7 +59,7 @@ The agent calls `request_keys` with:
 
 When you save, the plugin:
 
-- writes on the thread's own machine (so remote hosts work too);
+- writes on the machine where the thread runs (built for remote hosts too, but tested only on a local Mac so far);
 - replaces any `NAME=` or `export NAME=` line for those keys and keeps every other line;
 - quotes values that need it, and refuses values that span several lines;
 - sets the file to mode 600 and creates missing folders;

@@ -14,7 +14,7 @@ When a task needs an API key, the agent calls one tool, `request_keys`. A passwo
 
 - Replaces old values and keeps every other line of the file.
 - Refuses values that span several lines.
-- Works on the thread's own machine, remote hosts included.
+- Writes on the machine where the thread runs.
 - Re-reads and retries if the file changes during the save.
 
 ## Also included

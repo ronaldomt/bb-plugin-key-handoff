@@ -8,7 +8,7 @@
   },
   "bb": {
     "name": "Key Handoff",
-    "description": "Agents set up API keys without seeing them: a secure form in the chat writes each key straight into the right .env file.",
+    "description": "Set up API keys without your agent ever seeing them: paste each key into a form in the chat and it lands in the right .env file.",
     "branding": {
       "icon": "KeyRound"
     },
@@ -57,9 +57,23 @@
   },
   "keywords": [
     "bb-plugin",
-    "secrets",
     "api-keys",
+    "secrets",
+    "credentials",
+    "dotenv",
     "env",
-    "security"
-  ]
+    "security",
+    "codex",
+    "claude-code"
+  ],
+  "bbMarketplace": {
+    "category": "security",
+    "secondaryCategories": [
+      "agents-and-providers"
+    ],
+    "screenshots": [
+      "./screenshots/form.png",
+      "./screenshots/saved.png"
+    ]
+  }
 }
